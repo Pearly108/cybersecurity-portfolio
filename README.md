@@ -1,16 +1,27 @@
-#  My Cybersecurity Portfolio
-> Applied Computer Science & Engineering | Focused on Enterprise Risk & Defense
+# My Cybersecurity Portfolio
+Final-year CSE student | Focused on enterprise risk and defense
 
-##  Current Milestones
-- **Cisco NetAcad:** Introduction to Cybersecurity - **COMPLETED (September 2026)**
-- **OverTheWire Bandit:** Level 4 Cleared
+## Milestones
+- Cisco NetAcad: Introduction to Cybersecurity, completed September 2026
+- OverTheWire Bandit: Level 4 cleared (in progress)
 
-##  Technical Hands-On Labs
+## Currently Working On
+- [ ] OverTheWire Bandit, continuing through the Linux fundamentals levels
+- [ ] Wazuh SIEM home lab: simulate a brute-force attack and detect it
+- [ ] GRC mini-project: a risk assessment of a small fictional organization, mapped to NIST CSF 2.0
+- [ ] PortSwigger Web Security Academy: SQL injection and XSS labs
 
-###  1. Linux Core Foundations (OverTheWire)
-- **Levels Completed:** Bandit 0 to 4
-- **Skills Mastered:** Command line navigation (`cd`, `ls`), reading files (`cat`), inspecting file types (`file`), and handling hidden files or filenames containing spaces.
+## Hands-On Labs
+### Linux Foundations (OverTheWire Bandit)
+- Levels cleared: 0 to 5
+- Skills practiced: command-line navigation, reading files, identifying file types, handling hidden files and filenames with spaces
 
-###  2. Security Fundamentals (Cisco NetAcad)
-- **Course Completed:** Introduction to Cybersecurity
-- **Skills Practiced:** Foundational knowledge of the CIA Triad (Confidentiality, Integrity, Availability), data privacy principles, and identifying common threat vectors.
+### Security Fundamentals (Cisco NetAcad)
+- Course: Introduction to Cybersecurity
+- Skills practiced: CIA triad, data privacy principles, common threat vectors
+
+## Goal
+Cybersecurity internship in Bengaluru, then an MS in the US.
+
+## Contact
+LinkedIn: www.linkedin.com/in/pearly-hannah-p-bb3909244

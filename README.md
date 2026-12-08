@@ -13,4 +13,4 @@
 
 ###  2. Security Fundamentals (Cisco NetAcad)
 - **Course Completed:** Introduction to Cybersecurity
-- **Skills Mastered:** Foundational knowledge of the CIA Triad (Confidentiality, Integrity, Availability), data privacy principles, and identifying common threat vectors.
+- **Skills Practiced:** Foundational knowledge of the CIA Triad (Confidentiality, Integrity, Availability), data privacy principles, and identifying common threat vectors.

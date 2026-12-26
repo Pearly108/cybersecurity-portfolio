@@ -13,7 +13,7 @@ Final-year CSE student | Focused on enterprise risk and defense
 
 ## Hands-On Labs
 ### Linux Foundations (OverTheWire Bandit)
-- Levels cleared: 0 to 5
+- Levels cleared: 0 to 6
 - Skills practiced: command-line navigation, reading files, identifying file types, handling hidden files and filenames with spaces
 
 ### Security Fundamentals (Cisco NetAcad)

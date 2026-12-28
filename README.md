@@ -13,7 +13,7 @@ Focus: Network Security, Log Analysis, Python Tooling & Risk Assessment (NIST CS
 
 ## Labs & Certifications
 - **OverTheWire Bandit:** Levels 0–6 cleared (in progress) — CLI navigation, file inspection, hidden files, filenames with spaces, and locating files by size/permissions
-- **Cisco NetAcad:** Introduction to Cybersecurity (Sep 2026) | Networking Basics (in progress, Module 6/12)
+- **Cisco NetAcad:** Introduction to Cybersecurity (Sep 2026) | Networking Basics (in progress, Module 7/17)
 
 ## Active Next Steps
 - [ ] Completing Cisco Networking Basics (Modules 6–12)

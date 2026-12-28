@@ -4,7 +4,7 @@ Focus: Network Security, Log Analysis, Python Tooling & Risk Assessment (NIST CS
 
 ## Completed Projects
 - **[http-header-checker](https://github.com/Pearly108/http-header-checker)** — Python CLI tool that checks HTTP→HTTPS redirects, TLS certificate validity, and 5 core HTTP security headers with risk and remediation guidance. Verified against `example.com` (0/5) and `github.com` (5/5).
-- **ssh-bruteforce-detector** — Python script that parses auth logs to flag repeated failed SSH login attempts. *(add repo link once public)*
+- **[ssh-bruteforce-detector](https://github.com/Pearly108/ssh-bruteforce-detector)** — Python script that parses auth logs to flag repeated failed SSH login attempts. *(add repo link once public)*
 - **Risk Register (NIST CSF 2.0)** — Threat, likelihood/impact, and control mapping covering Identify, Protect, and Detect functions. *(add repo link once public)*
 
 ## Technical Skills

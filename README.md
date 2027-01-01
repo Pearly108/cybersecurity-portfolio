@@ -16,7 +16,7 @@ Focus: Network Security, Log Analysis, Python Tooling & Risk Assessment (NIST CS
 - **Cisco NetAcad:** Introduction to Cybersecurity (Sep 2026) | Networking Basics (in progress, Module 7/17)
 
 ## Active Next Steps
-- [ ] Completing Cisco Networking Basics (Modules 6–12)
+- [ ] Completing Cisco Networking Basics (Modules 8–17)
 - [ ] Wazuh SIEM home lab: simulate and detect a brute-force attack
 ## Goal
 Cybersecurity internship in Bengaluru, then an MS in the US.

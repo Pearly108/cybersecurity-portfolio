@@ -6,7 +6,7 @@ Focus: Network Security, Log Analysis, Python Tooling & Risk Assessment (NIST CS
 - **[http-header-checker](https://github.com/Pearly108/http-header-checker)** — Python CLI tool that checks HTTP→HTTPS redirects, TLS certificate validity, and 5 core HTTP security headers with risk and remediation guidance. Verified against `example.com` (0/5) and `github.com` (5/5).
 - **[ssh-bruteforce-detector](https://github.com/Pearly108/ssh-bruteforce-detector)** — Python script that parses auth logs to flag repeated failed SSH login attempts. *(add repo link once public)*
 - **[Risk Register (NIST CSF 2.0)](https://github.com/Pearly108/nist-csf-risk-register)** — Threat, likelihood/impact, and control mapping covering Identify, Protect, and Detect functions. 
-- **[Risk Register (NIST CSF 2.0)](https://github.com/Pearly108/nist-csf-risk-register)** — Threat, likelihood/impact, and control mapping across NIST CSF 2.0 functions (`Govern`, `Identify`, `Protect`, `Detect`, `Respond`, `Recover`).
+- **[phish-header-triage](https://github.com/Pearly108/phish-header-triage)** — Offline Python stdlib CLI tool (`triage.py`) that parses `.eml` headers (`From`, `Reply-To`, `Return-Path`, `Authentication-Results`, `Received`), flags SPF/DKIM/DMARC failures and domain mismatches, scores high-entropy URLs, defangs IOCs (`hxxp://`, `[.]`), and outputs `LOW`/`MEDIUM`/`HIGH` risk verdicts with JSON export. Tested against `suspicious_invoice.eml` and `benign_receipt.eml`.
   
 ## Technical Skills
 - **Scripting & CLI:** Python (`requests`), Git/GitHub, Linux CLI, Windows PowerShell

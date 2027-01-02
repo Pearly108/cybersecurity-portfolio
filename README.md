@@ -7,6 +7,7 @@ Focus: Network Security, Log Analysis, Python Tooling & Risk Assessment (NIST CS
 - **[ssh-bruteforce-detector](https://github.com/Pearly108/ssh-bruteforce-detector)** — Python script that parses auth logs to flag repeated failed SSH login attempts. *(add repo link once public)*
 - **[Risk Register (NIST CSF 2.0)](https://github.com/Pearly108/nist-csf-risk-register)** — Threat, likelihood/impact, and control mapping covering Identify, Protect, and Detect functions. 
 - **[phish-header-triage](https://github.com/Pearly108/phish-header-triage)** — Offline Python stdlib CLI tool (`triage.py`) that parses `.eml` headers (`From`, `Reply-To`, `Return-Path`, `Authentication-Results`, `Received`), flags SPF/DKIM/DMARC failures and domain mismatches, scores high-entropy URLs, defangs IOCs (`hxxp://`, `[.]`), and outputs `LOW`/`MEDIUM`/`HIGH` risk verdicts with JSON export. Tested against `suspicious_invoice.eml` and `benign_receipt.eml`.
+- **[ai-prompt-guard](https://github.com/Pearly108/ai-prompt-guard)** — Local-first Python stdlib CLI that screens prompts and simulated MCP/tool calls for instruction-override patterns, exfiltration commands, and secret/PII leakage (with redaction and tool allowlist gating), outputting `ALLOW`/`REVIEW`/`BLOCK` verdicts and JSON reports.
   
 ## Technical Skills
 - **Scripting & CLI:** Python (`requests`), Git/GitHub, Linux CLI, Windows PowerShell
